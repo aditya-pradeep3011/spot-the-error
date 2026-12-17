@@ -1,0 +1,16 @@
+[
+  {
+    "id": "edition-001",
+    "title": "Test",
+    "dateLabel": "test",
+    "paragraph": "This is a test. I repeat, this is a test. Nothing but a test.",
+    "mistake": {
+      "text": "is",
+      "occurrence": 2
+    },
+    "correctionLabel": "was",
+    "correction": "This is a test. I repeat, this was a test. Nothing but a test.",
+    "explanation": "Random explanation for the test paragraph",
+    "published": true
+  }
+]
