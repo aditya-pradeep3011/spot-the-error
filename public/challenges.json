@@ -1,16 +1,16 @@
 [
   {
     "id": "edition-001",
-    "title": "Test",
-    "dateLabel": "test",
-    "paragraph": "This is a test. I repeat, this is a test. Nothing but a test.",
+    "title": "The Monday Copy Edit",
+    "dateLabel": "17/12/2026",
+    "paragraph": "He is undefeated in 17 professional fights. All but one of his victories was by knockout.",
     "mistake": {
-      "text": "is",
-      "occurrence": 2
+      "text": "was",
+      "occurrence": 1
     },
-    "correctionLabel": "was",
-    "correction": "This is a test. I repeat, this was a test. Nothing but a test.",
-    "explanation": "Random explanation for the test paragraph",
+    "correctionLabel": "were",
+    "correction": "He is undefeated in 17 professional fights. All but one of his victories were by knockout.",
+    "explanation": "The subject is the plural \"all\", not the singular \"one\". So, we need a plural verb, \"were.\"",
     "published": true
   }
 ]
