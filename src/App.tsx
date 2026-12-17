@@ -161,7 +161,6 @@ function App() {
       </header>
 
       <section className="intro">
-        <p className="eyebrow">Quiz #1</p>
         <h1>Spot the error</h1>
         <p className="intro-copy">Here is one passage that contains one error in grammar or usage. Click on the word or words you think are wrong. If you get it right, you will see the explanation. If you're wrong, try again.</p>
       </section>
